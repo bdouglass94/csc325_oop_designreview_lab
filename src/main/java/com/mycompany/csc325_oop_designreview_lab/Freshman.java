@@ -10,6 +10,7 @@ public class Freshman extends Student {
         this.credits = credits;
     }
 
+    //Implement getters and setters
     public int getCredits() {
         return credits;
     }
@@ -18,8 +19,8 @@ public class Freshman extends Student {
         this.credits = credits;
     }
 
+    //Added toString method
     @Override
-
     public String toString() {
         return "Freshman { Name: " + getName() + ", Age: " + getAge() + ", Address: " + getAddress() + ", GPA: " + getGpa() + ", Credits: " + credits + " }";
     }
